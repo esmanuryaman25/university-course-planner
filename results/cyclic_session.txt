@@ -1,0 +1,77 @@
+$ ./run.sh data/cyclic
+Loaded 7 courses and 7 prerequisites from data/cyclic
+
+=== University Course Planner (7 courses, 7 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 7
+Course -> courses that require it
+CS101 -> CS102
+CS102 -> CS201
+CS201 -> CS301
+CS301 -> CS401, CS102
+CS401 -> 
+MATH101 -> MATH201
+MATH201 -> CS401
+
+=== University Course Planner (7 courses, 7 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 9
+Circular prerequisites: CS301 -> CS102 -> CS201 -> CS301
+Courses that cannot be ordered: CS102, CS201, CS301, CS401
+
+=== University Course Planner (7 courses, 7 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 11
+Kahn: 0.033 ms, DFS: 1.217 ms (one run, only a rough indication)
+Kahn found an order: false
+DFS found an order:  false
+Circular prerequisites: CS301 -> CS102 -> CS201 -> CS301
+Courses that cannot be ordered: CS102, CS201, CS301, CS401
+
+=== University Course Planner (7 courses, 7 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 10
+Completed courses, separated by commas (empty for none): CS101
+Eligible courses:
+  MATH101  Calculus I                            6 credits
+Total: 1
+
+=== University Course Planner (7 courses, 7 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 0
+Goodbye.

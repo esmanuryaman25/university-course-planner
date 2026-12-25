@@ -1,0 +1,5 @@
+Chain of 1000 courses: Kahn ok, DFS ok
+Chain of 5000 courses: Kahn ok, DFS ok
+Chain of 10000 courses: Kahn ok, DFS ok
+Chain of 50000 courses: Kahn ok, DFS StackOverflowError
+Chain of 100000 courses: Kahn ok, DFS StackOverflowError

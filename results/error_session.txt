@@ -1,0 +1,139 @@
+$ ./run.sh
+Loaded 32 courses and 48 prerequisites from data/curriculum
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: abc
+Error: please enter a number from 0 to 14.
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 2
+Course code: CS101
+Course name: Again
+Credits: 6
+Error: Course already exists: CS101
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 2
+Course code: CS-9
+Course name: Bad code
+Credits: 6
+Error: Course code may contain only letters and digits: CS-9
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 2
+Course code: CS900
+Course name: New Course
+Credits: six
+Error: Please enter a whole number, not "six".
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 4
+Prerequisite (taken first): CS101
+Course that requires it: CS999
+Error: Unknown course: CS999
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 4
+Prerequisite (taken first): CS101
+Course that requires it: CS101
+Error: A course cannot be its own prerequisite: CS101
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 4
+Prerequisite (taken first): CS101
+Course that requires it: CS102
+Error: Prerequisite already exists: CS101 -> CS102
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 10
+Completed courses, separated by commas (empty for none): CS100, XX1
+Error: Unknown course: XX1
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 12
+Folder: no/such/folder
+Error: File not found: no/such/folder/courses.csv
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 0
+Goodbye.

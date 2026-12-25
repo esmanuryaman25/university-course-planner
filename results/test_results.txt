@@ -1,0 +1,22 @@
+PASS  T01  Main dataset loads and meets the minimum size
+PASS  T02  Add and remove a course, including its relationships
+PASS  T03  Direct prerequisites and dependents are correct
+PASS  T04  Kahn and DFS give valid orders for the main dataset
+PASS  T05  Order checker rejects wrong orders
+PASS  T06  Cycle is detected by both methods and named
+PASS  T07  Removing one prerequisite repairs the cycle
+PASS  T08  Eligible courses for typical completed lists
+PASS  T09  Empty catalog
+PASS  T10  Single course and courses without relationships
+PASS  T11  Unknown courses are rejected
+PASS  T12  Duplicate courses and prerequisites are rejected
+PASS  T13  Self-prerequisite and invalid course data are rejected
+PASS  T14  Damaged and missing files give clear errors
+PASS  T15  Save and load returns the same catalog
+PASS  T16  Generator: size, no cycle, same seed gives same graph
+PASS  T17  Kahn agrees with algs4 on 1000 random graphs
+PASS  T18  Different sizes: 10 to 100000 courses
+PASS  T19  Chain of 100000 courses
+PASS  T20  Menu survives wrong input and end of input
+
+Total: 20, passed: 20, failed: 0

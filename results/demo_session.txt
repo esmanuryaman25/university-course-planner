@@ -1,0 +1,216 @@
+$ ./run.sh
+Loaded 32 courses and 48 prerequisites from data/curriculum
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 8
+  1. CS100    Introduction to Computing             4 credits
+  2. ENG101   Academic English                      3 credits
+  3. MATH101  Calculus I                            6 credits
+  4. MATH110  Discrete Mathematics                  6 credits
+  5. CS103    Digital Logic                         5 credits
+  6. CS101    Programming I                         6 credits
+  7. ENG102   Technical Writing                     3 credits
+  8. PHYS101  Physics                               6 credits
+  9. MATH201  Linear Algebra                        6 credits
+ 10. MATH102  Calculus II                           6 credits
+ 11. CS102    Programming II                        6 credits
+ 12. CS202    Computer Architecture                 6 credits
+ 13. STAT201  Probability and Statistics            6 credits
+ 14. CS204    Web Development                       5 credits
+ 15. CS203    Object-Oriented Design                6 credits
+ 16. CS201    Data Structures                       6 credits
+ 17. CS303    Computer Networks                     6 credits
+ 18. CS308    Mobile Applications                   5 credits
+ 19. CS307    Computer Graphics                     5 credits
+ 20. CS306    Artificial Intelligence               6 credits
+ 21. CS305    Theory of Computation                 5 credits
+ 22. CS302    Operating Systems                     6 credits
+ 23. CS301    Algorithms                            6 credits
+ 24. CS205    Database Systems                      6 credits
+ 25. CS404    Information Security                  6 credits
+ 26. CS401    Machine Learning                      6 credits
+ 27. CS406    Cloud Computing                       5 credits
+ 28. CS403    Distributed Systems                   6 credits
+ 29. CS402    Compiler Design                       6 credits
+ 30. CS304    Software Engineering                  6 credits
+ 31. CS405    Deep Learning                         6 credits
+ 32. CS490    Graduation Project                   10 credits
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 11
+Kahn: 0.062 ms, DFS: 3.396 ms (one run, only a rough indication)
+Kahn order valid: true
+DFS order valid:  true
+Kahn: CS100 ENG101 MATH101 MATH110 CS103 CS101 ENG102 PHYS101 MATH201 MATH102 CS102 CS202 STAT201 CS204 CS203 CS201 CS303 CS308 CS307 CS306 CS305 CS302 CS301 CS205 CS404 CS401 CS406 CS403 CS402 CS304 CS405 CS490
+DFS:  MATH110 MATH101 MATH102 STAT201 MATH201 PHYS101 ENG101 ENG102 CS100 CS101 CS102 CS201 CS205 CS301 CS305 CS402 CS306 CS401 CS405 CS307 CS203 CS304 CS490 CS204 CS308 CS103 CS202 CS302 CS303 CS403 CS404 CS406
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 6
+Course code: CS201
+Direct prerequisites of Data Structures:
+  CS102    Programming II                        6 credits
+  MATH110  Discrete Mathematics                  6 credits
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 10
+Completed courses, separated by commas (empty for none): CS100, CS101, MATH101, MATH110
+Eligible courses:
+  CS102    Programming II                        6 credits
+  CS103    Digital Logic                         5 credits
+  ENG101   Academic English                      3 credits
+  MATH102  Calculus II                           6 credits
+  MATH201  Linear Algebra                        6 credits
+  PHYS101  Physics                               6 credits
+Total: 6
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 2
+Course code: CS310
+Course name: Game Development
+Credits: 5
+Added CS310.
+
+=== University Course Planner (33 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 4
+Prerequisite (taken first): CS307
+Course that requires it: CS310
+Added CS307 -> CS310.
+
+=== University Course Planner (33 courses, 49 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 4
+Prerequisite (taken first): CS310
+Course that requires it: CS307
+Added CS310 -> CS307.
+Warning: circular prerequisites: CS310 -> CS307 -> CS310
+
+=== University Course Planner (33 courses, 50 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 9
+Circular prerequisites: CS310 -> CS307 -> CS310
+Courses that cannot be ordered: CS307, CS310
+
+=== University Course Planner (33 courses, 50 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 8
+Error: No valid order exists. Circular prerequisites: CS310 -> CS307 -> CS310
+
+=== University Course Planner (33 courses, 50 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 5
+Prerequisite (taken first): CS310
+Course that requires it: CS307
+Removed CS310 -> CS307.
+
+=== University Course Planner (33 courses, 49 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 9
+No circular prerequisites.
+
+=== University Course Planner (33 courses, 49 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 3
+Course code: CS310
+Removed CS310 and 1 prerequisite(s) connected to it.
+
+=== University Course Planner (32 courses, 48 prerequisites) ===
+ 1. List courses              8. Show valid course order
+ 2. Add course                9. Check for circular prerequisites
+ 3. Remove course            10. Show eligible courses
+ 4. Add prerequisite         11. Compare Kahn and DFS
+ 5. Remove prerequisite      12. Load catalog from folder
+ 6. Show prerequisites       13. Save catalog to folder
+ 7. Show dependency list     14. Generate random catalog
+ 0. Exit
+Choice: 0
+Goodbye.
