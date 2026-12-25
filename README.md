@@ -108,6 +108,3 @@ java -cp out:lib/algs4.jar courseplanner.generator.CurriculumGenerator 1000 4000
 The project uses its `Digraph`, `Topological`, `DirectedCycle`, `DepthFirstOrder`, `SeparateChainingHashST`, `ST`, `SET`, `Queue` and `StdRandom`.
 Everything in `src`, `test` and `scripts` was written for this project. Kahn's algorithm does not use the library class `TopologicalX`.
 
-## Use of AI
-
-The code, tests, invented dataset, documentation and report were produced with the AI tool Claude Code (Anthropic).
