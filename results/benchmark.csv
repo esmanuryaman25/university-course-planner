@@ -1,0 +1,89 @@
+experiment,graph,vertices,edges,method,runs,median_ms,min_ms,max_ms
+size,acyclic,1000,4000,Kahn,21,0.0143,0.0140,0.0555
+size,acyclic,1000,4000,DFS (Topological),21,0.0417,0.0407,0.0900
+size,acyclic,1000,4000,DepthFirstOrder only,21,0.0238,0.0229,0.0433
+size,cyclic,1000,4001,Kahn,21,0.0130,0.0127,0.0458
+size,cyclic,1000,4001,DFS (Topological),21,0.0255,0.0247,0.1748
+size,cyclic,1000,4001,DepthFirstOrder only,21,0.0233,0.0221,0.0532
+layout,not copied,1000,4000,Kahn,21,0.0185,0.0180,0.0769
+layout,not copied,1000,4000,DFS (Topological),21,0.0878,0.0862,0.1725
+layout,not copied,1000,4000,DepthFirstOrder only,21,0.0281,0.0276,0.0338
+size,acyclic,5000,20000,Kahn,21,0.0945,0.0870,0.2555
+size,acyclic,5000,20000,DFS (Topological),21,0.3420,0.3001,0.5894
+size,acyclic,5000,20000,DepthFirstOrder only,21,0.1464,0.1435,0.2386
+size,cyclic,5000,20001,Kahn,21,0.0869,0.0825,0.2480
+size,cyclic,5000,20001,DFS (Topological),21,0.0186,0.0175,0.0582
+size,cyclic,5000,20001,DepthFirstOrder only,21,0.1468,0.1395,0.2678
+layout,not copied,5000,20000,Kahn,21,0.1435,0.1345,0.2395
+layout,not copied,5000,20000,DFS (Topological),21,0.3535,0.3290,0.5287
+layout,not copied,5000,20000,DepthFirstOrder only,21,0.1737,0.1690,0.2781
+size,acyclic,10000,40000,Kahn,21,0.4266,0.3627,0.5680
+size,acyclic,10000,40000,DFS (Topological),21,0.8439,0.7161,1.0682
+size,acyclic,10000,40000,DepthFirstOrder only,21,0.4007,0.3440,0.5425
+size,cyclic,10000,40001,Kahn,21,0.3041,0.2452,0.5243
+size,cyclic,10000,40001,DFS (Topological),21,0.0523,0.0440,0.1043
+size,cyclic,10000,40001,DepthFirstOrder only,21,0.4075,0.3323,0.5630
+layout,not copied,10000,40000,Kahn,21,0.4682,0.4408,0.7762
+layout,not copied,10000,40000,DFS (Topological),21,0.9740,0.8746,1.2725
+layout,not copied,10000,40000,DepthFirstOrder only,21,0.4834,0.4549,0.6078
+size,acyclic,50000,200000,Kahn,21,2.7895,2.6901,3.7150
+size,acyclic,50000,200000,DFS (Topological),21,5.9936,5.4730,10.0555
+size,acyclic,50000,200000,DepthFirstOrder only,21,2.9826,2.7592,15.0299
+size,cyclic,50000,200001,Kahn,21,2.7066,2.6291,3.2905
+size,cyclic,50000,200001,DFS (Topological),21,1.6513,1.6008,1.7660
+size,cyclic,50000,200001,DepthFirstOrder only,21,2.8082,2.6979,3.4050
+layout,not copied,50000,200000,Kahn,21,4.8058,4.5247,10.8972
+layout,not copied,50000,200000,DFS (Topological),21,7.4796,7.0544,27.1267
+layout,not copied,50000,200000,DepthFirstOrder only,21,3.8050,3.6478,4.9570
+size,acyclic,100000,400000,Kahn,21,7.5418,7.0581,21.7893
+size,acyclic,100000,400000,DFS (Topological),21,16.2963,15.0097,33.9518
+size,acyclic,100000,400000,DepthFirstOrder only,21,8.8445,7.8289,18.2412
+size,cyclic,100000,400001,Kahn,21,7.1903,6.9710,9.7677
+size,cyclic,100000,400001,DFS (Topological),21,3.6811,3.3729,14.4804
+size,cyclic,100000,400001,DepthFirstOrder only,21,8.0259,7.7259,13.5035
+layout,not copied,100000,400000,Kahn,21,19.2012,16.6001,21.3210
+layout,not copied,100000,400000,DFS (Topological),21,29.9693,27.8645,44.5243
+layout,not copied,100000,400000,DepthFirstOrder only,21,15.8783,14.3476,32.4893
+size,acyclic,200000,800000,Kahn,21,21.8743,20.6820,33.8164
+size,acyclic,200000,800000,DFS (Topological),21,54.6829,49.8331,69.6384
+size,acyclic,200000,800000,DepthFirstOrder only,21,28.1320,25.5985,42.6952
+size,cyclic,200000,800001,Kahn,21,22.0578,20.4938,36.4677
+size,cyclic,200000,800001,DFS (Topological),21,2.3852,2.1363,4.3883
+size,cyclic,200000,800001,DepthFirstOrder only,21,26.2395,24.7672,41.3709
+layout,not copied,200000,800000,Kahn,21,87.0883,74.8708,96.0060
+layout,not copied,200000,800000,DFS (Topological),21,120.7265,113.9668,131.2558
+layout,not copied,200000,800000,DepthFirstOrder only,21,59.8348,57.0394,69.3620
+size,acyclic,400000,1600000,Kahn,21,56.5418,54.6787,66.0206
+size,acyclic,400000,1600000,DFS (Topological),21,148.3335,140.0875,159.6346
+size,acyclic,400000,1600000,DepthFirstOrder only,21,75.1564,73.5744,85.9732
+size,cyclic,400000,1600001,Kahn,21,55.6210,55.0122,58.0154
+size,cyclic,400000,1600001,DFS (Topological),21,33.0156,31.1811,36.5083
+size,cyclic,400000,1600001,DepthFirstOrder only,21,80.1707,70.8225,85.3613
+layout,not copied,400000,1600000,Kahn,21,90.2041,86.9134,104.2010
+layout,not copied,400000,1600000,DFS (Topological),21,178.6615,168.5345,187.6367
+layout,not copied,400000,1600000,DepthFirstOrder only,21,89.6435,86.5292,99.8043
+density,acyclic,50000,50000,Kahn,21,1.2415,1.2046,1.2724
+density,acyclic,50000,50000,DFS (Topological),21,2.4870,2.4106,2.6246
+density,acyclic,50000,50000,DepthFirstOrder only,21,1.3860,1.3223,1.4994
+density,acyclic,50000,100000,Kahn,21,1.8561,1.8063,3.6905
+density,acyclic,50000,100000,DFS (Topological),21,3.8949,3.7040,7.5736
+density,acyclic,50000,100000,DepthFirstOrder only,21,2.1425,2.0025,3.8704
+density,acyclic,50000,200000,Kahn,21,2.7499,2.7071,8.5504
+density,acyclic,50000,200000,DFS (Topological),21,5.5731,5.4327,15.1857
+density,acyclic,50000,200000,DepthFirstOrder only,21,2.8738,2.7781,3.4915
+density,acyclic,50000,400000,Kahn,21,5.5873,5.3483,10.5000
+density,acyclic,50000,400000,DFS (Topological),21,9.8343,9.4536,23.4530
+density,acyclic,50000,400000,DepthFirstOrder only,21,5.1028,4.8858,5.8743
+density,acyclic,50000,800000,Kahn,21,13.0282,12.3345,26.3463
+density,acyclic,50000,800000,DFS (Topological),21,21.0974,19.8526,27.1426
+density,acyclic,50000,800000,DepthFirstOrder only,21,10.9303,10.2628,22.8970
+operations,acyclic,100,400,Rebuild graph,21,0.1828,0.1559,0.6912
+operations,acyclic,100,400,Eligible courses,21,0.0981,0.0806,0.3340
+operations,acyclic,1000,4000,Rebuild graph,21,0.8548,0.6898,1.5293
+operations,acyclic,1000,4000,Eligible courses,21,0.5663,0.5113,0.6985
+operations,acyclic,5000,20000,Rebuild graph,21,4.7465,4.4233,13.4246
+operations,acyclic,5000,20000,Eligible courses,21,3.2850,2.9469,5.4427
+operations,acyclic,10000,40000,Rebuild graph,21,9.8375,9.7045,14.6507
+operations,acyclic,10000,40000,Eligible courses,21,7.0272,6.7417,14.7529
+operations,acyclic,50000,200000,Rebuild graph,21,72.9034,70.6233,93.3468
+operations,acyclic,50000,200000,Eligible courses,21,62.2398,59.1557,79.8185
