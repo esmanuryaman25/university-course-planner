@@ -4,7 +4,7 @@ A Java console application that stores university courses and their prerequisite
 It finds a valid order for taking the courses, reports circular prerequisites and shows which courses a student can take next.
 
 Individual term project for the course *Data Structures* (2026/2027), Project 4.
-Repository: https://github.com/nevatunc/university-course-planner
+Repository: [GitHub repository link]
 
 ## Features
 
@@ -110,4 +110,4 @@ Everything in `src`, `test` and `scripts` was written for this project. Kahn's a
 
 ## Use of AI
 
-The code, tests, invented dataset, documentation and report were produced with the AI tool Claude Code (Anthropic), following the student's instructions.
+The code, tests, invented dataset, documentation and report were produced with the AI tool Claude Code (Anthropic).
