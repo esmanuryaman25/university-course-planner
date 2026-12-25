@@ -4,7 +4,7 @@ A Java console application that stores university courses and their prerequisite
 It finds a valid order for taking the courses, reports circular prerequisites and shows which courses a student can take next.
 
 Individual term project for the course *Data Structures* (2026/2027), Project 4.
-Repository: [GitHub repository link]
+Repository: https://github.com/esmanuryaman25/university-course-planner
 
 ## Features
 
