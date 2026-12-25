@@ -198,9 +198,10 @@ public class ConsoleMenu {
                 completed.enqueue(code);
             }
         }
+        Iterable<String> eligible = new CoursePlanner(catalog).eligibleCourses(completed);
         System.out.println("Eligible courses:");
         int count = 0;
-        for (String code : new CoursePlanner(catalog).eligibleCourses(completed)) {
+        for (String code : eligible) {
             System.out.println("  " + catalog.getCourse(code));
             count++;
         }
