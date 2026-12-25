@@ -1,0 +1,33 @@
+code,name,credits
+MATH101,Calculus I,6
+MATH102,Calculus II,6
+MATH110,Discrete Mathematics,6
+MATH201,Linear Algebra,6
+STAT201,Probability and Statistics,6
+PHYS101,Physics,6
+ENG101,Academic English,3
+ENG102,Technical Writing,3
+CS100,Introduction to Computing,4
+CS101,Programming I,6
+CS102,Programming II,6
+CS103,Digital Logic,5
+CS201,Data Structures,6
+CS202,Computer Architecture,6
+CS203,Object-Oriented Design,6
+CS204,Web Development,5
+CS205,Database Systems,6
+CS301,Algorithms,6
+CS302,Operating Systems,6
+CS303,Computer Networks,6
+CS304,Software Engineering,6
+CS305,Theory of Computation,5
+CS306,Artificial Intelligence,6
+CS307,Computer Graphics,5
+CS308,Mobile Applications,5
+CS401,Machine Learning,6
+CS402,Compiler Design,6
+CS403,Distributed Systems,6
+CS404,Information Security,6
+CS405,Deep Learning,6
+CS406,Cloud Computing,5
+CS490,Graduation Project,10
